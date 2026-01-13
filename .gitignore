@@ -1,0 +1,44 @@
+############################
+# Backend – Spring Boot
+############################
+SseApplication/target/
+SseApplication/.mvn/
+SseApplication/.idea/
+SseApplication/*.log
+SseApplication/*.iml
+SseApplication/.classpath
+SseApplication/.project
+SseApplication/.settings/
+
+############################
+# Frontend
+############################
+SseFrontend/node_modules/
+SseFrontend/dist/
+SseFrontend/build/
+SseFrontend/.env
+SseFrontend/.env.local
+SseFrontend/.cache
+
+############################
+# OS / Editor files
+############################
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+############################
+# Logs
+############################
+*.log
+
+############################
+# Misc
+############################
+*.class
+*.jar
+*.war
+*.ear
